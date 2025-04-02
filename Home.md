@@ -1,1 +1,3 @@
 Welcome to this tutorial, this tutorial will teach you how to make your favorite mod!
+I recommend you check out this tutorial! It might lead to something unexpected ......
+https://leotorrez.github.io/modding/guides/getting-started
